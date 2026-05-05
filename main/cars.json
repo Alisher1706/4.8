@@ -1,0 +1,19 @@
+[
+    {
+      "id": 2,
+      "brand": "Jetour",
+      "model": "Z5",
+      "year": 2024,
+      "color": "black",
+      "price": 120000
+    },
+    {
+      "id": 3,
+      "brand": "Gelik",
+      "model": "W463",
+      "year": 2024,
+      "color": "gray",
+      "price": 75000
+    }
+  
+  ]

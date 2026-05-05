@@ -1,0 +1,15 @@
+ [
+    {
+      "id": 1,
+      "name": "Pi Phone",
+      "brand": "Tesla",
+      "price": 600
+
+    },
+    {
+      "id": 2,
+      "name": "Galaxy S23",
+      "brand": "Samsung",
+      "price": 850
+    }
+  ]
